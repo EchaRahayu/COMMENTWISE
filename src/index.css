@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-serif: 'Playfair Display', Georgia, serif;
+    --font-mono: 'Courier Prime', monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #F9F5EB;
+    color: #2C2836;
+  }
+}
+
+.font-serif-bureau {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-mono-dossier {
+  font-family: 'Courier Prime', monospace;
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 3.5s ease-in-out infinite;
+}
